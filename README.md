@@ -1,2 +1,28 @@
-# sql-learning-journey
-Documenting my SQL learning journey through hands-on exercises, interactive challenges, and practical business analytics projects.
+# SQL Learning Journey
+
+## About This Repository
+I am developing practical SQL skills for business analytics, data analysis, and consulting through hands-on exercises and projects.
+
+## Learning Progress
+- [x] Lesson 1: Introduction to SELECT queries
+- [ ] Lesson 2: Filtering data using WHERE
+- [ ] Lesson 3: Additional query constraints
+- [ ] Lesson 4: Filtering and sorting
+- [ ] SQL JOINs
+- [ ] SQL Murder Mystery
+
+## Skills Acquired
+- Retrieving data from tables
+- Selecting specific columns
+- Using SELECT and FROM statements
+
+## Learning Resources
+- [SQLBolt](https://sqlbolt.com/)
+- [SQL Murder Mystery](https://mystery.knightlab.com/)
+
+## Future Goals
+- Develop intermediate SQL proficiency
+- Complete practical business analytics projects
+- Earn SQL skills certification
+
+**Started:** December 2, 2026
