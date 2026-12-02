@@ -5,7 +5,7 @@ I am developing practical SQL skills for business analytics, data analysis, and 
 
 ## Learning Progress
 - [x] Lesson 1: Introduction to SELECT queries
-- [ ] Lesson 2: Filtering data using WHERE
+- [x] Lesson 2: Filtering data using WHERE
 - [ ] Lesson 3: Additional query constraints
 - [ ] Lesson 4: Filtering and sorting
 - [ ] SQL JOINs
@@ -15,6 +15,9 @@ I am developing practical SQL skills for business analytics, data analysis, and 
 - Retrieving data from tables
 - Selecting specific columns
 - Using SELECT and FROM statements
+- Filtering records using WHERE
+- Using numerical comparison operators
+- Filtering ranges using BETWEEN and NOT BETWEEN
 
 ## Learning Resources
 - [SQLBolt](https://sqlbolt.com/)
