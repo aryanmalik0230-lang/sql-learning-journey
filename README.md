@@ -8,6 +8,7 @@ I am developing practical SQL skills for business analytics, data analysis, and 
 - [x] Lesson 2: Filtering data using WHERE
 - [x] Lesson 3: Additional query constraints
 - [x] Lesson 4: Filtering and sorting
+- [x] Review 1: Simple SELECT queries
 - [ ] SQL JOINs
 - [ ] SQL Murder Mystery
 
@@ -25,6 +26,8 @@ I am developing practical SQL skills for business analytics, data analysis, and 
 - Sorting query results using ORDER BY, ASC and DESC
 - Restricting query results using LIMIT
 - Skipping records using OFFSET
+- Combining filtering, sorting, LIMIT and OFFSET in a single query
+- Analyzing and ranking data based on numerical values
 
 ## Learning Resources
 - [SQLBolt](https://sqlbolt.com/)
