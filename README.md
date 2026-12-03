@@ -8,8 +8,10 @@ I am developing practical SQL skills for business analytics, data analysis, and 
 - [x] Lesson 2: Filtering data using WHERE
 - [x] Lesson 3: Additional query constraints
 - [x] Lesson 4: Filtering and sorting
+- [x] SQL Review: Simple SELECT queries
 - [x] Review 1: Simple SELECT queries
-- [ ] SQL JOINs
+- [x] Lesson 6: Multi-table queries using INNER JOIN
+- [ ] Lesson 7: OUTER JOINs
 - [ ] SQL Murder Mystery
 
 ## Skills Acquired
@@ -28,6 +30,10 @@ I am developing practical SQL skills for business analytics, data analysis, and 
 - Skipping records using OFFSET
 - Combining filtering, sorting, LIMIT and OFFSET in a single query
 - Analyzing and ranking data based on numerical values
+- Combining data from multiple tables using INNER JOIN
+- Matching records across tables using the ON clause
+- Filtering and sorting results from joined tables
+- Comparing numerical values across columns
 
 ## Learning Resources
 - [SQLBolt](https://sqlbolt.com/)
