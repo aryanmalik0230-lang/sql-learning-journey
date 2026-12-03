@@ -7,7 +7,7 @@ I am developing practical SQL skills for business analytics, data analysis, and 
 - [x] Lesson 1: Introduction to SELECT queries
 - [x] Lesson 2: Filtering data using WHERE
 - [x] Lesson 3: Additional query constraints
-- [ ] Lesson 4: Filtering and sorting
+- [x] Lesson 4: Filtering and sorting
 - [ ] SQL JOINs
 - [ ] SQL Murder Mystery
 
@@ -21,6 +21,10 @@ I am developing practical SQL skills for business analytics, data analysis, and 
 - Filtering text using LIKE and NOT LIKE
 - Pattern matching using % and _ wildcards
 - Filtering text using equality and inequality operators
+- Removing duplicate results using DISTINCT
+- Sorting query results using ORDER BY, ASC and DESC
+- Restricting query results using LIMIT
+- Skipping records using OFFSET
 
 ## Learning Resources
 - [SQLBolt](https://sqlbolt.com/)
