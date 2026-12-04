@@ -9,9 +9,9 @@ I am developing practical SQL skills for business analytics, data analysis, and 
 - [x] Lesson 3: Additional query constraints
 - [x] Lesson 4: Filtering and sorting
 - [x] SQL Review: Simple SELECT queries
-- [x] Review 1: Simple SELECT queries
 - [x] Lesson 6: Multi-table queries using INNER JOIN
-- [ ] Lesson 7: OUTER JOINs
+- [x] Lesson 7: OUTER JOINs
+- [ ] Lesson 8: A short note on NULLs
 - [ ] SQL Murder Mystery
 
 ## Skills Acquired
@@ -34,6 +34,11 @@ I am developing practical SQL skills for business analytics, data analysis, and 
 - Matching records across tables using the ON clause
 - Filtering and sorting results from joined tables
 - Comparing numerical values across columns
+- Combining multiple tables using LEFT JOIN and RIGHT JOIN
+- Understanding the differences between INNER and OUTER JOINs
+- Retrieving unmatched records across tables
+- Understanding NULL values in joined results
+- Selecting appropriate JOIN types based on business requiremen
 
 ## Learning Resources
 - [SQLBolt](https://sqlbolt.com/)
