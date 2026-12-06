@@ -13,7 +13,8 @@ I am developing practical SQL skills for business analytics, data analysis, and 
 - [x] Lesson 7: OUTER JOINs
 - [x] Lesson 8: A short note on NULLs
 - [x] Lesson 9: Queries with expressions
-- [ ] Lesson 10: Queries with aggregates (Pt. 1)
+- [x] Lesson 10: Queries with aggregates (Pt. 1)
+- [ ] Lesson 11: Queries with aggregates (Pt. 2)
 - [ ] SQL Murder Mystery
 
 ## Skills Acquired
@@ -51,6 +52,12 @@ I am developing practical SQL skills for business analytics, data analysis, and 
 - Converting numerical values into percentages and millions
 - Using the modulo (%) operator to identify even and odd numbers
 - Combining mathematical expressions with JOIN and WHERE clauses
+- Summarizing data using SQL aggregate functions
+- Using COUNT(), SUM(), AVG(), MIN() and MAX()
+- Grouping records by categories using GROUP BY
+- Calculating averages and totals across groups
+- Understanding the difference between grouped and ungrouped aggregations
+- Generating summary metrics for business analysis
 
 ## Learning Resources
 - [SQLBolt](https://sqlbolt.com/)
