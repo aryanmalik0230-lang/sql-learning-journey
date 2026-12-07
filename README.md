@@ -14,7 +14,8 @@ I am developing practical SQL skills for business analytics, data analysis, and 
 - [x] Lesson 8: A short note on NULLs
 - [x] Lesson 9: Queries with expressions
 - [x] Lesson 10: Queries with aggregates (Pt. 1)
-- [ ] Lesson 11: Queries with aggregates (Pt. 2)
+- [x] Lesson 11: Queries with aggregates (Pt. 2)
+- [ ] Lesson 12: Order of execution of a Query
 - [ ] SQL Murder Mystery
 
 ## Skills Acquired
@@ -58,6 +59,12 @@ I am developing practical SQL skills for business analytics, data analysis, and 
 - Calculating averages and totals across groups
 - Understanding the difference between grouped and ungrouped aggregations
 - Generating summary metrics for business analysis
+- Understanding the differences between WHERE and HAVING
+- Filtering individual records before aggregation using WHERE
+- Filtering aggregated groups using HAVING
+- Understanding the differences between COUNT(*) and COUNT(column)
+- Combining aggregate functions with mathematical expressions
+- Combining JOINs, filtering and aggregation for business analysis
 
 ## Learning Resources
 - [SQLBolt](https://sqlbolt.com/)
