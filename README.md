@@ -15,7 +15,7 @@ I am developing practical SQL skills for business analytics, data analysis, and 
 - [x] Lesson 9: Queries with expressions
 - [x] Lesson 10: Queries with aggregates (Pt. 1)
 - [x] Lesson 11: Queries with aggregates (Pt. 2)
-- [ ] Lesson 12: Order of execution of a Query
+- [x] Lesson 12: Order of execution of a Query
 - [ ] SQL Murder Mystery
 
 ## Skills Acquired
@@ -65,6 +65,10 @@ I am developing practical SQL skills for business analytics, data analysis, and 
 - Understanding the differences between COUNT(*) and COUNT(column)
 - Combining aggregate functions with mathematical expressions
 - Combining JOINs, filtering and aggregation for business analysis
+- Understanding the logical order of SQL query execution
+- Distinguishing SQL clause syntax order from logical execution order
+- Understanding column alias availability during query execution
+- Applying logical query execution principles to multi-table analytical queries
 
 ## Learning Resources
 - [SQLBolt](https://sqlbolt.com/)
