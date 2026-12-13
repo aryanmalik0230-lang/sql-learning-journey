@@ -16,7 +16,7 @@ I am developing practical SQL skills for business analytics, data analysis, and 
 - [x] Lesson 10: Queries with aggregates (Pt. 1)
 - [x] Lesson 11: Queries with aggregates (Pt. 2)
 - [x] Lesson 12: Order of execution of a Query
-- [ ] SQL Murder Mystery
+- [x] SQL Murder Mystery (including bonus challenge)
 
 ## Skills Acquired
 - Retrieving data from tables
@@ -69,6 +69,13 @@ I am developing practical SQL skills for business analytics, data analysis, and 
 - Distinguishing SQL clause syntax order from logical execution order
 - Understanding column alias availability during query execution
 - Applying logical query execution principles to multi-table analytical queries
+- Interpreting relational database schemas
+- Applying SQL to multi-step investigations
+- Filtering records using IN and BETWEEN
+- Combining multiple filtering conditions
+- Using aggregation to identify matching records
+- Cross-referencing evidence across multiple tables
+- Applying SQL to practical analytical problem-solving
 
 ## Learning Resources
 - [SQLBolt](https://sqlbolt.com/)
@@ -78,5 +85,14 @@ I am developing practical SQL skills for business analytics, data analysis, and 
 - Develop intermediate SQL proficiency
 - Complete practical business analytics projects
 - Earn SQL skills certification
+
+## Projects Completed
+
+### SQL Murder Mystery
+
+- Successfully identified both the murderer and the mastermind.
+- Applied SQL queries across multiple relational tables.
+- Completed the main investigation and bonus challenge through guided practice.
+- Practiced filtering, joins, aggregation, and analytical problem-solving.
 
 **Started:** December 2, 2026
