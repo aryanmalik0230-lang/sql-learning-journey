@@ -16,6 +16,9 @@ I am developing practical SQL skills for business analytics, data analysis, and 
 - [x] Lesson 10: Queries with aggregates (Pt. 1)
 - [x] Lesson 11: Queries with aggregates (Pt. 2)
 - [x] Lesson 12: Order of execution of a Query
+- [x] Lesson 13 — Inserting rows
+- [x] Lesson 14 — Updating rows
+- [x] Lesson 15 — Deleting rows
 - [x] SQL Murder Mystery (including bonus challenge)
 
 ## Skills Acquired
@@ -76,6 +79,12 @@ I am developing practical SQL skills for business analytics, data analysis, and 
 - Using aggregation to identify matching records
 - Cross-referencing evidence across multiple tables
 - Applying SQL to practical analytical problem-solving
+- Inserting new records using INSERT INTO and VALUES
+- Updating existing records using UPDATE and SET
+- Modifying multiple columns in a single query
+- Deleting records using DELETE FROM
+- Applying WHERE conditions to safely modify and remove records
+- Understanding fundamental CRUD operations
 
 ## Learning Resources
 - [SQLBolt](https://sqlbolt.com/)
