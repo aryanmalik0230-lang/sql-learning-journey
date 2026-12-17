@@ -19,6 +19,9 @@ I am developing practical SQL skills for business analytics, data analysis, and 
 - [x] Lesson 13 — Inserting rows
 - [x] Lesson 14 — Updating rows
 - [x] Lesson 15 — Deleting rows
+- [x] Lesson 16 — Creating tables
+- [x] Lesson 17 — Altering tables
+- [x] Lesson 18 — Dropping tables
 - [x] SQL Murder Mystery (including bonus challenge)
 
 ## Skills Acquired
@@ -85,6 +88,15 @@ I am developing practical SQL skills for business analytics, data analysis, and 
 - Deleting records using DELETE FROM
 - Applying WHERE conditions to safely modify and remove records
 - Understanding fundamental CRUD operations
+- Creating database tables using CREATE TABLE
+- Defining column names and appropriate data types
+- Understanding fundamental column constraints and default values
+- Modifying existing table structures using ALTER TABLE
+- Adding new columns to existing tables
+- Assigning default values using DEFAULT
+- Removing tables using DROP TABLE
+- Using IF EXISTS to prevent errors when dropping nonexistent tables
+- Understanding fundamental Data Definition Language (DDL) operations
 
 ## Learning Resources
 - [SQLBolt](https://sqlbolt.com/)
