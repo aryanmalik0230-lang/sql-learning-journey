@@ -116,6 +116,7 @@ I am developing practical SQL skills for business analytics, data analysis, and 
 ## Learning Resources
 - [SQLBolt](https://sqlbolt.com/)
 - [SQL Murder Mystery](https://mystery.knightlab.com/)
+- [ChatGPT](https://chatgpt.com/) — Guided intermediate SQL learning, practical business scenarios, query feedback, and revision exercises.
 
 ## Future Goals
 - Develop intermediate SQL proficiency
