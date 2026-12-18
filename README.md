@@ -24,6 +24,16 @@ I am developing practical SQL skills for business analytics, data analysis, and 
 - [x] Lesson 18 — Dropping tables
 - [x] SQL Murder Mystery (including bonus challenge)
 
+### Intermediate SQL
+
+- [x] Introduction to scalar subqueries
+- [x] Subqueries with aggregate functions
+- [x] Conditional subqueries using WHERE
+- [ ] Subqueries using IN and NOT IN
+- [ ] CASE WHEN expressions
+- [ ] Common Table Expressions (CTEs)
+- [ ] Window functions
+
 ## Skills Acquired
 - Retrieving data from tables
 - Selecting specific columns
@@ -97,6 +107,11 @@ I am developing practical SQL skills for business analytics, data analysis, and 
 - Removing tables using DROP TABLE
 - Using IF EXISTS to prevent errors when dropping nonexistent tables
 - Understanding fundamental Data Definition Language (DDL) operations
+- Writing scalar subqueries using aggregate functions
+- Dynamically filtering records against calculated averages
+- Understanding inner and outer query relationships
+- Applying independent filtering conditions within subqueries
+- Combining subqueries with multiple conditions and sorting
 
 ## Learning Resources
 - [SQLBolt](https://sqlbolt.com/)
