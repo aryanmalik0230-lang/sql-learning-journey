@@ -16,12 +16,12 @@ I am developing practical SQL skills for business analytics, data analysis, and 
 - [x] Lesson 10: Queries with aggregates (Pt. 1)
 - [x] Lesson 11: Queries with aggregates (Pt. 2)
 - [x] Lesson 12: Order of execution of a Query
-- [x] Lesson 13 — Inserting rows
-- [x] Lesson 14 — Updating rows
-- [x] Lesson 15 — Deleting rows
-- [x] Lesson 16 — Creating tables
-- [x] Lesson 17 — Altering tables
-- [x] Lesson 18 — Dropping tables
+- [x] Lesson 13: Inserting rows
+- [x] Lesson 14: Updating rows
+- [x] Lesson 15: Deleting rows
+- [x] Lesson 16: Creating tables
+- [x] Lesson 17: Altering tables
+- [x] Lesson 18: Dropping tables
 - [x] SQL Murder Mystery (including bonus challenge)
 
 ### Intermediate SQL
